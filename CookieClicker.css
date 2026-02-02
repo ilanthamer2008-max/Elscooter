@@ -1,0 +1,25 @@
+
+img{
+    width: 200px;
+    height: 200px;
+  }
+*{
+  background-image: url(cookiebackgroundimage);
+  text-align: center;
+  color: white;
+}
+
+#knapp{
+    padding: 0px;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+}
+.grishockey{
+    display: flex;
+    flex-direction: column;
+}
+#Autoclicker{
+    max-width: 200px;
+    text-align: center;
+}

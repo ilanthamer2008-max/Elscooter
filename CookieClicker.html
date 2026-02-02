@@ -1,0 +1,45 @@
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookieclicker</title>
+    <link rel="stylesheet" href="CookieClicker.css">
+</head>
+<body>
+   
+    <p id="output"></p>
+
+<section class="grishockey">
+    <button id="knapp"><img src="cookieimage.png"></button>
+    <button id="Autoclicker">Autoclicker</button>
+</section>
+<script>
+ 
+        let utText = 0;
+        let work = false;
+        let timerid = null;
+        
+        const text = document.getElementById('output');
+        const knapp = document.getElementById('knapp');
+        const Autoclicker = document.getElementById('Autoclicker')
+ knapp.addEventListener('click', function (event){
+            utText +=1;
+
+            text.textContent = utText +" cookies";
+        });
+        Autoclicker.addEventListener('click', function(event) {
+            if(work==false){
+            work = true;
+            timerid = setInterval(function(){
+                utText += 1;
+                text.textContent = utText+" cookies";
+            } ,1000);
+         } else {
+            work = false;
+            clearInterval(timerid);
+              }
+            });
+       
+    </script>
+</body>
+</html>
